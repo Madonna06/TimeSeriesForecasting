@@ -5,3 +5,10 @@ Google this when learning
 
 To test if data is white noise or a random walk, check the autocorrelation function (ACF) and use a unit root test like the Augmented Dickey-Fuller (ADF) test. White noise has no serial correlation and is stationary. A random walk has a unit root, is non-stationary, and shows high persistence in its ACF.
 
+Mixed Differencing: This technique combines both first-order and seasonal differencing, which is especially useful for data showing both trends and seasonality.
+
+The Mathematical Order
+Apply seasonal differencing first if the seasonal pattern is strong.
+Apply first-order differencing next on the new seasonal differences.
+You can also reverse the order. The final stationary series stays the same.
+
