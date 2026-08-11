@@ -3,3 +3,5 @@ https://github.com/Devinterview-io/time-series-interview-questions
 ### Regression Detrending
 Google this when learning
 
+To test if data is white noise or a random walk, check the autocorrelation function (ACF) and use a unit root test like the Augmented Dickey-Fuller (ADF) test. White noise has no serial correlation and is stationary. A random walk has a unit root, is non-stationary, and shows high persistence in its ACF.
+
